@@ -1,0 +1,20 @@
+def calculate_discount(price: float, discount_percent: float) -> float:
+    """
+    Calculate the final price after applying a discount.
+    If discount_percent is 20 or higher, applies the discount.
+    Otherwise, returns the original price.
+    """
+    if discount_percent >= 20:
+        return price * (1 - discount_percent / 100)
+    return price
+
+def main():
+    try:
+        price = float(input("Enter the original price: "))
+        discount_percent = float(input("Enter the discount percentage: "))
+        final_price = calculate_discount(price, discount_percent)
+        if final_price != price:
+            print(f"Discount applied! Final price: {final_price:.2f}")
+        else:
+            print(f"No discount applied. Final price: {price:.2f}")
+    except
